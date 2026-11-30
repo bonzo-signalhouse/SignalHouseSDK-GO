@@ -128,8 +128,11 @@ type Response struct {
     Data    json.RawMessage // response body (unmarshal as needed)
     Status  int             // HTTP status code
     Error   string          // error message for non-2xx responses
+    Details json.RawMessage // the API error body's "details", when it has one
 }
 ```
+
+Non-2xx responses carry `Details` when the API returns one. Connector tokens get 429 `CONNECTOR_CAP_EXCEEDED` (`code`, with `cap`, `limit` and `retryAfterSeconds`) or 503 `CONNECTOR_CAP_UNAVAILABLE` (with `retryAfterSeconds`). Unmarshal `resp.Details` to read them, and wait `retryAfterSeconds` before retrying.
 
 ## File Uploads
 
