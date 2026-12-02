@@ -8,6 +8,10 @@ package signalhouse
 import sdk "github.com/signalhouse-sms/sdk-go/signalhouse"
 
 var NewClient = sdk.NewClient
+var NewResponse = sdk.NewResponse
+var WithData = sdk.WithData
+var WithDetails = sdk.WithDetails
+var WithError = sdk.WithError
 
 type APIError = sdk.APIError
 type AddCreditCommentParams = sdk.AddCreditCommentParams
@@ -26,6 +30,7 @@ type AdminGetGroupsParams = sdk.AdminGetGroupsParams
 type AdminGetOnboardingParams = sdk.AdminGetOnboardingParams
 type AdminGetOnboardingsParams = sdk.AdminGetOnboardingsParams
 type AdminGetTemplatesParams = sdk.AdminGetTemplatesParams
+type AdminGetUserFilterOptionsParams = sdk.AdminGetUserFilterOptionsParams
 type AdminGetUsersParams = sdk.AdminGetUsersParams
 type AdminLinkExternalParams = sdk.AdminLinkExternalParams
 type AdminUpdateComplianceStatusParams = sdk.AdminUpdateComplianceStatusParams
@@ -292,6 +297,7 @@ type ResetPasswordParams = sdk.ResetPasswordParams
 type ResetPasswordWithTokenParams = sdk.ResetPasswordWithTokenParams
 type ResolveShortCodeCancellationParams = sdk.ResolveShortCodeCancellationParams
 type Response = sdk.Response
+type ResponseOption = sdk.ResponseOption
 type ResumeAgentConversationParams = sdk.ResumeAgentConversationParams
 type RevetBrandParams = sdk.RevetBrandParams
 type ReviewRegistrationParams = sdk.ReviewRegistrationParams
