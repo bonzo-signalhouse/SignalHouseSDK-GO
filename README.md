@@ -89,6 +89,7 @@ All API methods are organized by domain:
 | `client.Campaigns` | `CampaignsService` | 10DLC campaign management |
 | `client.Compliance` | `ComplianceService` | Compliance cases (`/compliance`) Signal House opens on a carrier suspension or escalation: read cases, answer requirements, upload and download files |
 | `client.Groups` | `GroupsService` | Group management |
+| `client.Insights` | `InsightsService` | AI Insights reads (`/insights`): reports, what replies were about, and the AI read of one message (404 until AI Insights is enabled) |
 | `client.Landings` | `LandingsService` | Landing page management (with file upload) |
 | `client.Messages` | `MessagesService` | SMS, MMS, group messaging, analytics |
 | `client.Templates` | `TemplatesService` | Versioned message templates (`/template`): drafts, publish, validate, media |
