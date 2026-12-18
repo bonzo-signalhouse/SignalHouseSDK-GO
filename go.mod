@@ -2,4 +2,4 @@ module github.com/bonzo-signalhouse/SignalHouseSDK-GO
 
 go 1.21
 
-require github.com/signalhouse-sms/sdk-go v1.21.2
+require github.com/signalhouse-sms/sdk-go v1.22.0
